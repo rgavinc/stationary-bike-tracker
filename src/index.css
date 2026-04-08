@@ -30,6 +30,13 @@ body {
   min-height: 100vh;
 }
 
+body {
+  background: radial-gradient(circle at top, rgba(63, 81, 181, 0.24), transparent 28%),
+    radial-gradient(circle at right, rgba(139, 92, 246, 0.15), transparent 24%),
+    linear-gradient(180deg, #0f172a 0%, #020617 100%);
+  color: #ffffff;
+}
+
 h1 {
   font-size: 3.2em;
   line-height: 1.1;
